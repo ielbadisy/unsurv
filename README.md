@@ -1,7 +1,7 @@
 unsurv: Unsupervised Clustering of Individualized Survival Curves
 ================
 
-# unsurv
+# unsurv <img src="man/figures/logo.png" align="right" height="139" alt="unsurv hex logo: a hydrangea" />
 
 <!-- badges: start -->
 [![CRAN status](https://www.r-pkg.org/badges/version/unsurv)](https://CRAN.R-project.org/package=unsurv)
